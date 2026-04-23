@@ -70,7 +70,7 @@ export function MaestroMonitor() {
             </svg>
           </div>
           <div>
-            <h1 className="text-sm font-semibold text-gray-900">Maestro Process Monitor</h1>
+            <h1 className="text-sm font-semibold text-gray-900">Maestro Control Center</h1>
             <p className="text-xs text-gray-400">
               {isActive ? (
                 <span className="flex items-center gap-1">
