@@ -2,7 +2,7 @@
 
 A production-grade UiPath Coded Web Application for monitoring and managing Maestro processes in real-time. Built with React, TypeScript, and the UiPath SDK, this single-page application provides comprehensive visibility into your automation workflows.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/rahulmukherjee97/maestro-rahulapp-1)
 
 ## Features
 
@@ -124,7 +124,7 @@ bun run preview
 
 This application is configured for deployment on Cloudflare Pages.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/rahulmukherjee97/maestro-rahulapp-1)
 
 #### Manual Deployment
 
