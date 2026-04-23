@@ -1,4 +1,4 @@
 {
-  "scope": "OR.Execution",
+  "scope": "PIMS OR.Execution.Read",
   "clientId": "750897d8-65e0-4796-8979-a5aafe7b9961"
 }
